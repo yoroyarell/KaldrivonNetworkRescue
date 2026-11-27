@@ -52,3 +52,11 @@ Hints controls the planning board and mentor advice, with the preference saved o
 
 ## Difficulty
 Easy preserves the original simulation and legacy saves/replays. Normal, Hard and Expert increase demand growth, event frequency, prices and service/trust targets while reducing budgets. Expert begins with three daily actions, has same-day PM freshness, and locks hints off. Tutorial always uses Easy. Campaign links, friend challenges, autosaves and score replays carry difficulty; scoreboards filter it separately. The server stores harder results separately from the legacy Easy table.
+
+Maintenance & Data Backup
+
+The permanent leaderboard is backed up automatically using GitHub Actions to help preserve player scores and challenge history.
+
+Scheduled backup workflows are periodically reviewed to ensure continued operation and data preservation.
+
+Last maintenance review: November 27, 2026.
